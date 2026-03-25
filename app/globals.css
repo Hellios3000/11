@@ -1,0 +1,1 @@
+@import \"tailwindcss\";\n@theme {\n  --color-brand-50: #fdf8f6;\n  --color-brand-100: #f2e8e5;\n  --color-brand-600: #8c3b2b;\n  --color-brand-700: #712e22;\n  --color-brand-900: #3d1912;\n  --font-serif: 'Playfair Display', serif;\n}\nbody { background-color: var(--color-brand-50); color: var(--color-brand-900); font-family: sans-serif; }
